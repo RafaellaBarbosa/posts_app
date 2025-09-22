@@ -1,16 +1,63 @@
-# posts_app
+# Posts App
 
-A new Flutter project.
+Um aplicativo Flutter simples para exibir posts usando **Flutter BLoC** para gerenciamento de estado e integração com uma API de posts.
 
-## Getting Started
+## Tecnologias
 
-This project is a starting point for a Flutter application.
+- Flutter >= 3.0  
+- Dart  
+- Flutter BLoC (`flutter_bloc`)  
+- HTTP/REST API  
 
-A few resources to get you started if this is your first Flutter project:
+## Funcionalidades
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Listagem de posts obtidos via API  
+- Gerenciamento de estado com BLoC  
+- Estrutura organizada em camadas: `bloc`, `pages` e `services`  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Estrutura do Projeto
+
+```
+posts_app/
+│
+├── bloc/             # Cubits e estados do BLoC
+│   └── post_cubit.dart
+├── pages/            # Telas do app
+│   └── post.dart
+├── services/         # Integração com API
+│   └── post_api.dart
+├── main.dart         # Ponto de entrada do app
+└── pubspec.yaml
+```
+
+## Como Rodar
+
+1. Clone o repositório:  
+```bash
+git clone https://github.com/RafaellaBarbosa/posts_app.git
+```
+
+2. Entre na pasta do projeto:  
+```bash
+cd posts_app
+```
+
+3. Instale as dependências:  
+```bash
+flutter pub get
+```
+
+4. Rode o aplicativo:  
+```bash
+flutter run
+```
+
+## Observações
+
+- Certifique-se de que o dispositivo/emulador esteja configurado corretamente.  
+- A API usada deve estar disponível e retornar os dados esperados para o funcionamento correto do app.  
+
+## Contato
+
+Desenvolvido por Rafaella Barbosa Costa.
+
